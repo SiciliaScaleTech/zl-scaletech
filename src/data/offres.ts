@@ -32,6 +32,8 @@ export interface Offer {
 
 const payment = 'Moyens de paiement installés (CB, PayPal, Stripe…) : prêt à vendre dès la livraison';
 const support = '1 mois de support offert';
+/** Inclus dans toutes les offres : point clé pour les praticiennes. */
+const testimonials = "Témoignages de vos clients intégrés directement à la page d'accueil";
 
 export const OFFERS: Offer[] = [
 	{
@@ -43,9 +45,10 @@ export const OFFERS: Offer[] = [
 			vitrine: {
 				price: 600,
 				delay: '2 à 3 semaines',
-				teaser: 'Un site de 3 pages pour lancer votre activité avec une présence professionnelle.',
+				teaser: 'Un site de 3 pages pour lancer votre activité avec une présence rassurante et professionnelle.',
 				included: [
 					'3 pages : Accueil, Contact et 1 page légale regroupée',
+					testimonials,
 					'1 template Premium (maquette), 1 cycle de retouches',
 					'Formulaire de contact sécurisé (anti-spam)',
 					'SEO de base (balises, titres)',
@@ -56,10 +59,11 @@ export const OFFERS: Offer[] = [
 			'e-commerce': {
 				price: 1200,
 				delay: '4 à 5 semaines',
-				teaser: "Une boutique jusqu'à 10 produits, prête à vendre dès la livraison.",
+				teaser: "Une boutique jusqu'à 10 produits (bons cadeaux, ateliers, coffrets…), prête à vendre dès la livraison.",
 				included: [
 					"Jusqu'à 10 produits",
 					"Jusqu'à 6 pages : Accueil, Boutique, Contact, Panier et Commande (générées automatiquement), 1 page légale regroupée",
+					testimonials,
 					payment,
 					'Un mode de livraison simple configuré',
 					'1 template Premium (maquette), 1 cycle de retouches',
@@ -78,9 +82,10 @@ export const OFFERS: Offer[] = [
 			vitrine: {
 				price: 1200,
 				delay: '3 à 5 semaines',
-				teaser: 'Un site de 5 pages pour présenter votre métier, vos services et votre savoir-faire.',
+				teaser: 'Un site de 5 pages pour présenter votre approche, vos séances et vos tarifs.',
 				included: [
 					'5 pages : Accueil, À propos, Services, Contact, 1 page légale regroupée',
+					testimonials,
 					'2 templates Premium (maquettes), accompagnement et validation de la maquette',
 					'Formulaire de contact sécurisé, gestion des cookies (bannière et conformité)',
 					'SEO avancé (balises, titres, vitesse de chargement)',
@@ -96,6 +101,7 @@ export const OFFERS: Offer[] = [
 				included: [
 					"Jusqu'à 20 produits",
 					"Jusqu'à 10 pages : Accueil, Boutique, catégories, À propos, Contact, pages légales",
+					testimonials,
 					'2 templates Premium (maquettes), accompagnement et validation de la maquette',
 					payment,
 					'Modes de livraison configurés',
@@ -115,9 +121,10 @@ export const OFFERS: Offer[] = [
 			vitrine: {
 				price: 1800,
 				delay: '4 à 6 semaines',
-				teaser: "Jusqu'à 10 pages pour détailler vos savoir-faire et montrer vos réalisations.",
+				teaser: "Jusqu'à 10 pages pour détailler chaque accompagnement et partager les témoignages des familles.",
 				included: [
-					"Jusqu'à 10 pages : Accueil, À propos, Services (pages dédiées si besoin), Réalisations, Contact avec formulaire et calendrier, pages légales",
+					"Jusqu'à 10 pages : Accueil, À propos, Services (pages dédiées si besoin), Contact avec formulaire et calendrier, pages légales",
+					testimonials,
 					'2 templates Premium (maquettes), accompagnement, ajustement et validation complète de la maquette',
 					'Formulaire de contact sécurisé (anti-spam), gestion des cookies',
 					'SEO avancé (balises, titres, vitesse de chargement)',
@@ -134,6 +141,7 @@ export const OFFERS: Offer[] = [
 				included: [
 					"Jusqu'à 40 produits",
 					"Jusqu'à 10 pages : Accueil, Boutique, À propos, catégories et produits, Panier, Commande, Contact, pages légales",
+					testimonials,
 					'2 templates Premium (maquettes), accompagnement, ajustement et validation complète',
 					payment,
 					'Modes de livraison configurés',
@@ -156,9 +164,10 @@ export const OFFERS: Offer[] = [
 			vitrine: {
 				price: null,
 				delay: 'Délai défini lors du cadrage',
-				teaser: 'Un site codé à la main, comme une pièce unique, pensé autour de votre identité.',
+				teaser: 'Un site codé à la main, unique, pensé autour de votre identité et de votre univers.',
 				included: [
 					"Développement 100 % personnalisé, hors WordPress, avec l'appui de l'intelligence artificielle",
+					testimonials,
 					'Sécurité renforcée : aucun CMS tiers exposé, aucun plugin vulnérable',
 					'Performance optimale',
 					'Design original, pensé autour de votre identité',
