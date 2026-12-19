@@ -70,8 +70,8 @@
 	width: 0.55rem;
 	height: 0.55rem;
 	border-radius: 50%;
-	background: var(--color-gold);
-	box-shadow: 0 0 0 0.25rem rgb(224 180 76 / 0.18);
+	background: var(--color-blush);
+	box-shadow: 0 0 0 0.25rem rgb(233 184 176 / 0.18);
 }
 
 .hero-panel {
@@ -186,7 +186,7 @@
 	height: 0.55rem;
 	margin: 0.55rem 0 0 -1.75rem;
 	border-radius: 50%;
-	background: var(--color-gold);
+	background: var(--color-blush);
 }
 
 .offers {
@@ -218,7 +218,7 @@
 }
 
 .offer-grid .card--night {
-	border-top-color: var(--color-gold);
+	border-top-color: var(--color-blush);
 	background: var(--color-night);
 }
 
@@ -237,7 +237,7 @@
 }
 
 .card--night .offer-label {
-	color: var(--color-gold);
+	color: var(--color-blush);
 }
 
 .offer-price {
@@ -254,7 +254,8 @@
 	gap: 0.35rem;
 	margin-top: 0.1rem;
 	color: var(--color-night);
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
+	font-weight: 400;
 	font-size: 1.7rem;
 	line-height: 1;
 }
@@ -289,7 +290,7 @@
 }
 
 .offer-grid .card--night p {
-	color: #e6dfee;
+	color: #f1e2e6;
 }
 
 .offer-grid .text-link {
@@ -297,7 +298,7 @@
 }
 
 .offer-grid .card--night .text-link {
-	color: var(--color-gold);
+	color: var(--color-blush);
 }
 
 .offers-switch {
@@ -368,7 +369,7 @@
 }
 
 .maintenance-heading .section-heading__intro {
-	color: #e6dfee;
+	color: #f1e2e6;
 }
 
 .maintenance-heading .button--light {
@@ -390,14 +391,14 @@
 	min-height: 0;
 	padding: clamp(1.25rem, 2vw, 1.75rem);
 	border: 1px solid rgb(255 255 255 / 0.14);
-	border-top: 0.3rem solid var(--color-gold);
+	border-top: 0.3rem solid var(--color-blush);
 	border-radius: var(--radius-md);
 	background: rgb(255 255 255 / 0.04);
 	box-shadow: none;
 }
 
 .maintenance-plan-label {
-	color: var(--color-gold);
+	color: var(--color-blush);
 	font-size: 0.72rem;
 	font-weight: 600;
 	letter-spacing: 0.08em;
@@ -411,9 +412,9 @@
 
 .maintenance-range {
 	color: var(--color-white);
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
 	font-size: clamp(1.5rem, 2.2vw, 2.25rem);
-	font-weight: 600;
+	font-weight: 400;
 	line-height: 1;
 	white-space: nowrap;
 }
@@ -428,15 +429,15 @@
 }
 
 .maintenance-note {
-	color: #e6dfee;
+	color: #f1e2e6;
 	font-size: 0.9rem;
 }
 
 .maintenance-range span {
-	font-family: 'Inter', sans-serif;
+	font-family: var(--font-body);
 	font-size: 0.8rem;
 	font-weight: 500;
-	color: #e6dfee;
+	color: #f1e2e6;
 }
 
 .faq-preview {
@@ -471,9 +472,9 @@
 .faq-list summary {
 	position: relative;
 	padding: 1.25rem 2.5rem 1.25rem 0;
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
 	font-size: clamp(1.2rem, 2vw, 1.55rem);
-	font-weight: 600;
+	font-weight: 400;
 	line-height: 1.2;
 	cursor: pointer;
 	list-style: none;
@@ -489,7 +490,7 @@
 	right: 0;
 	top: 1rem;
 	color: var(--color-violet);
-	font-family: 'Inter', sans-serif;
+	font-family: var(--font-body);
 	font-size: 1.5rem;
 	font-weight: 400;
 }
@@ -563,14 +564,15 @@
 	height: 2.25rem;
 	padding: 0.35rem 0.5rem;
 	border-radius: 0.35rem;
-	background: rgb(14 0 32 / 0.72);
+	background: rgb(43 17 39 / 0.72);
 	object-fit: contain;
 }
 
 .work-card-visual span {
 	position: relative;
 	z-index: 1;
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
+	font-weight: 400;
 	font-size: 4rem;
 	line-height: 0.8;
 	color: rgb(255 255 255 / 0.78);
@@ -581,7 +583,7 @@
 }
 
 .work-card--gold .work-card-visual {
-	background: var(--color-gold);
+	background: var(--color-blush);
 }
 
 .work-card--gold .work-card-visual > img:first-child {
@@ -669,7 +671,7 @@
 	position: absolute;
 	inset: 1.5rem 0 auto;
 	height: 1px;
-	background: linear-gradient(90deg, transparent, rgb(224 180 76 / 0.65), transparent);
+	background: linear-gradient(90deg, transparent, rgb(233 184 176 / 0.65), transparent);
 }
 
 .final-cta-inner {
@@ -692,7 +694,7 @@
 
 .final-cta-copy > p:last-child {
 	max-width: 48rem;
-	color: #e6dfee;
+	color: #f1e2e6;
 	font-size: 1.1rem;
 }
 
@@ -704,7 +706,7 @@
 }
 
 .final-cta-action p {
-	color: #e6dfee;
+	color: #f1e2e6;
 	font-size: 0.9rem;
 }
 
@@ -739,10 +741,11 @@
 
 .stat {
 	display: inline-block;
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
+	font-weight: 400;
 	font-size: clamp(2.5rem, 4vw, 4rem);
 	line-height: 1;
-	color: var(--color-gold);
+	color: var(--color-blush);
 }
 
 @media (max-width: 760px) {

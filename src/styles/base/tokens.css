@@ -2,20 +2,22 @@
 
 :root {
 	--color-aubergine: #4a1942;
-	--color-violet: #5b1aa0;
-	--color-violet-dark: #431277;
-	--color-night: #0e0020;
-	--color-sand: #f6f1e7;
-	--color-cream: #fdfbf7;
+	--color-violet: #8a2d6e; /* prune : boutons et liens (nom historique conservé) */
+	--color-violet-dark: #6e2257;
+	--color-night: #2b1127;
+	--color-sand: #f8eeea;
+	--color-cream: #fffbf9;
 	--color-white: #ffffff;
-	--color-gold: #e0b44c;
-	--color-muted: #5e5268;
+	--color-blush: #e9b8b0;
+	--color-muted: #6a5560;
+	--font-display: 'DM Serif Display', Georgia, serif;
+	--font-body: 'Mulish', system-ui, sans-serif;
 	--content-width: 72rem;
 	--space-section: clamp(4.5rem, 9vw, 8rem);
 	--space-gutter: clamp(1.25rem, 4vw, 4rem);
 	--radius-sm: 0.5rem;
 	--radius-md: 1rem;
 	--radius-lg: 1.5rem;
-	--shadow-soft: 0 1rem 3rem rgb(14 0 32 / 0.08);
-	--shadow-deep: 0 1.5rem 4rem rgb(14 0 32 / 0.22);
+	--shadow-soft: 0 1rem 3rem rgb(43 17 39 / 0.08);
+	--shadow-deep: 0 1.5rem 4rem rgb(43 17 39 / 0.22);
 }

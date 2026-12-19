@@ -34,7 +34,7 @@
 }
 
 .on-demand__hours { color: var(--color-violet); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
-.on-demand__pack strong { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1.1; }
+.on-demand__pack strong { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.75rem); line-height: 1.1; }
 .on-demand__pack .muted { font-size: 0.875rem; }
 
 .on-demand__coverage {
@@ -47,7 +47,7 @@
 .on-demand__coverage ul { display: grid; gap: 0.5rem; margin: 1rem 0 0; padding-left: 1.2rem; }
 
 .maintenance-cta__inner { display: grid; justify-items: start; gap: 1.25rem; max-width: 44rem; }
-.maintenance-cta__inner p { color: #e6dfee; font-size: 1.125rem; }
+.maintenance-cta__inner p { color: #f1e2e6; font-size: 1.125rem; }
 .maintenance-cta .button--light { color: var(--color-violet); }
 
 @media (max-width: 900px) {

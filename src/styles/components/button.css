@@ -27,7 +27,7 @@
 
 
 /* Composant Button.astro (classe button--component). */
-.button.button--component { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.75rem 1.25rem; border: 2px solid transparent; border-radius: var(--radius-sm); font: 600 0.9375rem/1 'Inter', sans-serif; text-decoration: none; transition: transform 180ms ease, background-color 180ms ease, color 180ms ease; }
+.button.button--component { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.75rem 1.25rem; border: 2px solid transparent; border-radius: var(--radius-sm); font: 600 0.9375rem/1 var(--font-body); text-decoration: none; transition: transform 180ms ease, background-color 180ms ease, color 180ms ease; }
 .button.button--component:hover { transform: translateY(-2px); }
 .button--component.button--primary { background: var(--color-violet); color: var(--color-white); }
 .button--component.button--primary:hover { background: var(--color-violet-dark); }

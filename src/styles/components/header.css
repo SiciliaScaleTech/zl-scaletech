@@ -4,7 +4,7 @@
 	position: sticky;
 	top: 0;
 	z-index: 20;
-	background: rgb(253 251 247 / 0.88);
+	background: rgb(255 251 249 / 0.88);
 	backdrop-filter: blur(0.6rem);
 	border-bottom: 1px solid rgb(74 25 66 / 0.08);
 }
@@ -41,7 +41,8 @@
 }
 
 .brand-wordmark {
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-display);
+	font-weight: 400;
 	font-size: 1.2rem;
 	line-height: 1.1;
 	letter-spacing: -0.04em;
@@ -83,7 +84,7 @@
 .main-nav a:focus-visible,
 .main-nav a.active {
 	color: var(--color-night);
-	background: rgb(91 26 160 / 0.08);
+	background: rgb(138 45 110 / 0.08);
 }
 
 /*
@@ -112,7 +113,7 @@
 .nav-dropdown__toggle[open] summary,
 .nav-dropdown__toggle summary.active {
 	color: var(--color-night);
-	background: rgb(91 26 160 / 0.08);
+	background: rgb(138 45 110 / 0.08);
 }
 .nav-dropdown__toggle summary.active { font-weight: bolder; text-decoration: underline; }
 
