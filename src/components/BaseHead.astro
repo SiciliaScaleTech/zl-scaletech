@@ -2,10 +2,10 @@
 import '../styles/global.css';
 import { SITE_TITLE } from '../consts';
 import { safeJson } from '../utils/safe-json';
-// Polices préchargées : titres (Fraunces) et texte courant (Inter 400). Évite le décalage
+// Polices préchargées : titres (DM Serif Display) et texte courant (Mulish 400). Évite le décalage
 // de mise en page quand la police de remplacement est échangée (Lighthouse : CLS).
-import frauncesUrl from '../assets/fonts/fraunces-latin-600.woff2?url';
-import interUrl from '../assets/fonts/inter-latin-400.woff2?url';
+import displayFontUrl from '../assets/fonts/dm-serif-display-latin-400.woff2?url';
+import bodyFontUrl from '../assets/fonts/mulish-latin-400.woff2?url';
 
 interface Props { title: string; description: string; noindex?: boolean; }
 const { title, description, noindex = false } = Astro.props;
@@ -36,8 +36,8 @@ const organizationSchema = {
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#4a1942" />
-<link rel="preload" href={frauncesUrl} as="font" type="font/woff2" crossorigin />
-<link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={displayFontUrl} as="font" type="font/woff2" crossorigin />
+<link rel="preload" href={bodyFontUrl} as="font" type="font/woff2" crossorigin />
 <!-- Icônes : favicon.ico (16/32/48 px), PNG 192 px pour Google (multiple de 48 px), icône iOS 180 px. -->
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png" />

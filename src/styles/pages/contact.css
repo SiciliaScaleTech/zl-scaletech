@@ -8,7 +8,7 @@
 }
 
 .contact-intro { position: sticky; top: 7rem; display: grid; gap: 1.25rem; }
-.contact-intro h1 { font-size: clamp(1.75rem, 3.5vw, 2.75rem); }
+.contact-intro h1 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
 .contact-intro__text { font-size: 1.125rem; }
 
 .contact-promise {
@@ -22,7 +22,7 @@
 	box-shadow: var(--shadow-soft);
 }
 
-.contact-promise span { color: var(--color-gold); }
+.contact-promise span { color: var(--color-blush); }
 
 .contact-steps__title { margin-top: 1rem; font-size: 1.35rem; }
 
@@ -95,7 +95,7 @@
 	font-size: 0.9rem;
 	transition: border-color 180ms ease, background-color 180ms ease;
 }
-.type-choice:hover span { border-color: rgb(91 26 160 / 0.5); }
+.type-choice:hover span { border-color: rgb(138 45 110 / 0.5); }
 .type-choice input:checked + span { border-color: var(--color-violet); background: var(--color-violet); color: var(--color-white); }
 .type-choice input:focus-visible + span { outline: 3px solid var(--color-aubergine); outline-offset: 2px; }
 

@@ -5,15 +5,17 @@ body {
 	margin: 0;
 	background: var(--color-cream);
 	color: var(--color-night);
-	font-family: 'Inter', sans-serif;
+	font-family: var(--font-body);
 	font-size: 1rem;
 	line-height: 1.6;
+	/* Pas de faux gras : DM Serif Display n'a qu'une graisse, Mulish s'arrête à 600. */
+	font-synthesis-weight: none;
 	-webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3 { margin: 0; font-family: 'Fraunces', serif; font-weight: 600; line-height: 1.05; letter-spacing: 0; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 1.05; letter-spacing: 0; }
 h1 { font-size: clamp(2rem, 4.75vw, 3.75rem); }
-h2 { font-size: clamp(1.625rem, 3.25vw, 2.625rem); }
+h2 { font-size: clamp(1.5rem, 2.8vw, 2.25rem); }
 h3 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
 p { margin: 0; }
 a { color: inherit; }
@@ -26,9 +28,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section--night { background: var(--color-night); color: var(--color-white); }
 .section--sand { background: var(--color-sand); }
 .eyebrow { color: var(--color-violet); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
-.section--night .eyebrow { color: var(--color-gold); }
+.section--night .eyebrow { color: var(--color-blush); }
 .muted { color: var(--color-muted); }
-.section--night .muted { color: #e6dfee; }
+.section--night .muted { color: #f1e2e6; }
 .section--night .card--light { color: var(--color-night); }
 .section--night .card--light .eyebrow { color: var(--color-violet); }
 .section--night .card--light .muted { color: var(--color-muted); }

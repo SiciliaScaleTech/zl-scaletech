@@ -13,7 +13,7 @@ const values = [
 
 <SiteLayout
 	title="À propos : une agence web à vos côtés | Z&L ScaleTech"
-	description="Z&L ScaleTech : des sites qui rapportent des clients, sécurisés et suivis après la mise en ligne. Découvrez notre histoire et nos valeurs."
+	description="Z&L ScaleTech accompagne les professionnels du bien-être de la maman et de l'enfant : des sites qui amènent des rendez-vous, sécurisés et suivis après la mise en ligne. Découvrez notre histoire et nos valeurs."
 >
 	<main>
 		<!-- Chapitre 1 : qui je suis -->
@@ -21,7 +21,20 @@ const values = [
 			<div class="site-container about-chapter">
 				<div class="about-chapter__head">
 					<p class="eyebrow">À propos</p>
-					<h1>Votre site, sous bonne garde.</h1>
+					<h1>Votre site, <span class="whitespace-nowrap">sous bonne garde.</span></h1>
+					<!-- Portrait en médaillon, en écho au médaillon du dragon (chapitre 03) -->
+					<picture class="about-portrait">
+						<source type="image/avif" srcset="/assets/portrait/portrait.avif 1x, /assets/portrait/portrait@2x.avif 2x" />
+						<source type="image/webp" srcset="/assets/portrait/portrait.webp 1x, /assets/portrait/portrait@2x.webp 2x" />
+						<img
+							src="/assets/portrait/portrait.jpg"
+							srcset="/assets/portrait/portrait.jpg 1x, /assets/portrait/portrait@2x.jpg 2x"
+							width="320"
+							height="320"
+							fetchpriority="high"
+							alt="Portrait de la fondatrice de Z&L ScaleTech"
+						/>
+					</picture>
 				</div>
 				<div class="about-chapter__body">
 					<h2 class="about-chapter__title"><span class="about-number" aria-hidden="true">01</span> Qui je suis</h2>
@@ -30,8 +43,8 @@ const values = [
 						puis la vente dans le bâtiment, puis la création de sites web, après un déclic venu d'un jeu vidéo.
 					</p>
 					<p>
-						Ce que j'en retiens : je connais le terrain commercial, je sais ce qu'un entrepreneur attend de son site,
-						et je sais que ça doit lui rapporter des clients, pas juste faire joli.
+						Ce que j'en retiens : je connais le terrain commercial, je sais ce qu'un praticien attend de son site :
+						qu'il lui amène des rendez-vous, pas juste qu'il fasse joli.
 					</p>
 				</div>
 			</div>
@@ -45,8 +58,9 @@ const values = [
 				</div>
 				<div class="about-chapter__body">
 					<p>
-						Deux raisons. D'abord, avoir du temps pour mes enfants. Ensuite, et surtout, permettre à des entrepreneurs
-						d'avoir un site qui leur rapporte des clients.
+						Deux raisons. D'abord, avoir du temps pour mes enfants. Maman moi-même, je sais ce que vaut l'accompagnement
+						que vous offrez aux familles. Ensuite, et surtout, permettre à celles et ceux qui en prennent soin
+						d'avoir un site qui leur amène des rendez-vous.
 					</p>
 					<p class="about-highlight">
 						Trop de sites sont livrés puis oubliés, endormis depuis des siècles. Le mien travaille pour vous,
@@ -78,7 +92,7 @@ const values = [
 					</p>
 					<ul class="about-dragon__keys">
 						<li><strong>Les écailles</strong> forment une armure : c'est la sécurité.</li>
-						<li><strong>« Scale »</strong>, c'est aussi la croissance : votre site grandit avec votre entreprise.</li>
+						<li><strong>« Scale »</strong>, c'est aussi la croissance : votre site grandit avec votre activité.</li>
 					</ul>
 				</div>
 			</div>
@@ -106,7 +120,7 @@ const values = [
 			<div class="site-container about-vision__inner">
 				<h2 class="about-chapter__title"><span class="about-number" aria-hidden="true">05</span> Ma vision</h2>
 				<blockquote>
-					<p>Que mes clients se consacrent à leur métier, l'esprit tranquille.</p>
+					<p>Que mes clients se consacrent aux familles qu'ils accompagnent, l'esprit tranquille.</p>
 				</blockquote>
 				<p class="about-vision__text">
 					Même en cas de cyberattaque, ils savent que mon équipe est là pour réagir et les accompagner.

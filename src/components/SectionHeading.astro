@@ -1,9 +1,11 @@
 ---
 interface Props { eyebrow?: string; title: string; intro?: string; }
 const { eyebrow, title, intro } = Astro.props;
+// Un « \n » dans le titre force un retour à la ligne (ex. après une virgule).
+const titleLines = title.split('\n');
 ---
 <div class="section-heading">
 	{eyebrow && <p class="eyebrow">{eyebrow}</p>}
-	<h2>{title}</h2>
+	<h2>{titleLines.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h2>
 	{intro && <p class="section-heading__intro muted">{intro}</p>}
 </div>

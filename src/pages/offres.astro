@@ -5,6 +5,9 @@ import SiteTypeSwitch from '../components/SiteTypeSwitch.astro';
 import { OFFERS, OFFER_TERMS, offerPrice, type SiteType } from '../data/offres';
 import SiteLayout from '../layouts/SiteLayout.astro';
 
+// Nombre de prestations visibles sur chaque carte ; le reste se déplie avec « En savoir plus ».
+const KEY_POINTS = 4;
+
 const terms = [
 	{ title: 'À fournir de votre côté', items: OFFER_TERMS.provide },
 	{ title: 'Déroulement', items: OFFER_TERMS.process },
@@ -14,15 +17,15 @@ const terms = [
 ---
 
 <SiteLayout
-	title="Création de site internet vitrine et e-commerce | Z&L ScaleTech"
-	description="Création de site internet WordPress vitrine ou e-commerce, ou site sur mesure : des offres claires dès 600 € HT pour les PME et entreprises artisanales, avec un accompagnement après la livraison."
+	title="Offres de création de site bien-être maman et enfant | Z&L ScaleTech"
+	description="Création de site internet WordPress vitrine ou e-commerce, ou site sur mesure : des offres claires dès 600 € HT pour les professionnels du bien-être de la maman et de l'enfant, témoignages inclus et accompagnement après la livraison."
 >
 	<main>
 		<section class="section offers-page">
 			<div class="site-container site-type-scope">
 				<div class="offers-page__intro">
 					<p class="eyebrow">Création de site internet</p>
-					<h1>Un site pensé pour votre métier, à chaque étape.</h1>
+					<h1>Un site pensé pour votre accompagnement,<br /> à chaque étape.</h1>
 					<p class="offers-page__text muted">
 						Vitrine ou boutique en ligne, chaque offre comprend la conception, la mise en ligne et un mois de support.
 						Tous les tarifs sont indiqués hors taxes.
@@ -47,9 +50,17 @@ const terms = [
 									<p class="pricing-delay">{variant.price === null ? variant.delay : `Délai estimé : ${variant.delay}`}</p>
 									{offer.condition && <p class="pricing-condition">{offer.condition}</p>}
 									<ul class="pricing-list">
-										{variant.included.map((item) => <li>{item}</li>)}
+										{variant.included.slice(0, KEY_POINTS).map((item) => <li>{item}</li>)}
 									</ul>
-									{variant.note && <p class="pricing-note">{variant.note}</p>}
+									{(variant.included.length > KEY_POINTS || variant.note) && (
+										<details class="pricing-more">
+											<summary>En savoir plus</summary>
+											<ul class="pricing-list pricing-list--more">
+												{variant.included.slice(KEY_POINTS).map((item) => <li>{item}</li>)}
+											</ul>
+											{variant.note && <p class="pricing-note">{variant.note}</p>}
+										</details>
+									)}
 									<Button variant={offer.only ? 'light' : 'primary'} href={`/contact?offre=${offer.id}-${type}`}>Demander un devis</Button>
 								</div>
 							))}
@@ -84,7 +95,7 @@ const terms = [
 		<section class="section section--night offers-cta">
 			<div class="site-container offers-cta__inner">
 				<h2>Vous hésitez entre deux offres&nbsp;?</h2>
-				<p>Parlez-nous de votre métier : nous vous conseillons le format juste, sans surdimensionner.</p>
+				<p>Parlez-nous de votre pratique : nous vous conseillons le format juste, sans surdimensionner.</p>
 				<Button variant="light" href="/contact">Demander un devis <span aria-hidden="true">&rarr;</span></Button>
 			</div>
 		</section>
