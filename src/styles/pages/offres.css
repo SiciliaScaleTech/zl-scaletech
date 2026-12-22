@@ -10,7 +10,9 @@
 	/* 2 × 2 : cartes larges, détail dépliable. */
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 1.5rem;
-	align-items: start;
+	/* Les 4 cartes à la même hauteur (lignes égales) ; « En savoir plus » les agrandit toutes. */
+	grid-auto-rows: 1fr;
+	align-items: stretch;
 	margin-top: clamp(2.5rem, 5vw, 3.5rem);
 }
 
@@ -19,11 +21,8 @@
 @media (min-width: 1101px) {
 	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-grid {
 		grid-template-columns: repeat(3, minmax(0, 1fr));
-		align-items: stretch;
 	}
 	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-list--more { columns: 1; }
-	/* Boutons alignés en bas des 3 cartes */
-	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-body .button { margin-top: auto; }
 }
 
 .pricing-card {
@@ -109,7 +108,7 @@
 
 .pricing-note { color: var(--color-muted); font-size: 0.85rem; font-style: italic; }
 
-.pricing-body .button { margin-top: 0.5rem; align-self: flex-start; }
+.pricing-body .button { margin-top: auto; align-self: flex-start; }
 
 /* « En savoir plus » : détail complet sans JavaScript */
 .pricing-more { border-top: 1px solid rgb(74 25 66 / 0.12); padding-top: 0.75rem; }
@@ -171,6 +170,7 @@
 
 @media (max-width: 700px) {
 	.offers-page__intro h1 { max-width: none; }
+	.pricing-grid { grid-auto-rows: auto; }
 	.pricing-grid,
 	.terms-grid { grid-template-columns: 1fr; }
 	.pricing-more .pricing-list--more { columns: 1; }
