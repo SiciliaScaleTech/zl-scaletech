@@ -4,6 +4,16 @@ import HeaderLink from './HeaderLink.astro';
 
 // « Offres » reste actif sur les pages /offres et /maintenance.
 const offersActive = /^\/(offres|maintenance)(\/|$)/.test(Astro.url.pathname);
+
+// Menu burger (téléphone) : mêmes destinations, sous-menu Offres déplié.
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const mobileLinks = [
+	{ href: '/', label: 'Accueil' },
+	{ href: '/offres', label: 'Création de site' },
+	{ href: '/maintenance', label: 'Maintenance' },
+	{ href: '/a-propos', label: 'À propos' },
+	{ href: '/contact', label: 'Contact' },
+];
 ---
 
 <header class="site-header">
@@ -48,6 +58,25 @@ const offersActive = /^\/(offres|maintenance)(\/|$)/.test(Astro.url.pathname);
 			<HeaderLink href="/contact">Contact</HeaderLink>
 		</nav>
 
-		<a class="button button--primary header-cta" href="/contact">Demander un devis</a>
+		<!-- Sur téléphone, « Demander un devis » devient « Devis » -->
+		<a class="button button--primary header-cta" href="/contact"><span class="header-cta__prefix">Demander un&nbsp;</span><span class="header-cta__word">devis</span></a>
+
+		<!--
+			Menu burger (téléphone uniquement), sans JavaScript : <details> s'ouvre et se ferme
+			au toucher ; le panneau se déplie sous la barre, sur toute la largeur.
+		-->
+		<details class="mobile-menu">
+			<summary class="mobile-menu__toggle">
+				<span class="mobile-menu__icon" aria-hidden="true"><span></span></span>
+				<span class="sr-only">Menu</span>
+			</summary>
+			<nav class="mobile-menu__panel" aria-label="Navigation principale">
+				<ul>
+					{mobileLinks.map((link) => (
+						<li><a href={link.href} aria-current={path === link.href ? 'page' : undefined}>{link.label}</a></li>
+					))}
+				</ul>
+			</nav>
+		</details>
 	</div>
 </header>
