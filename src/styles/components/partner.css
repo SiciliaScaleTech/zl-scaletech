@@ -68,7 +68,7 @@
 
 @media (max-width: 900px) {
 	.partner { grid-template-columns: 1fr; }
-	.partner__logo { max-width: 9rem; justify-self: start; }
+	.partner__logo { max-width: 9rem; justify-self: center; }
 	.partner__points { grid-template-columns: 1fr; }
 	.partner-reminder { grid-template-columns: 1fr; }
 	.partner-reminder__logo { max-width: 4.5rem; }
