@@ -28,8 +28,9 @@
 
 .hero-copy h1 {
 	max-width: none;
-	font-size: clamp(2.25rem, 3.3vw, 3.5rem);
-	line-height: 1.08;
+	/* 3 lignes imposées par des <br> : taille calée pour qu'aucune ligne ne se recoupe. */
+	font-size: clamp(1.875rem, 2.9vw, 3rem);
+	line-height: 1.12;
 	letter-spacing: 0;
 	color: #fff;
 }
@@ -755,9 +756,9 @@
 	}
 	.hero-copy h1 {
 		max-width: none;
-		font-size: clamp(2rem, 8vw, 2.75rem);
-		line-height: 0.95;
-		letter-spacing: -0.04em;
+		font-size: 6.2vw;
+		line-height: 1.15;
+		letter-spacing: 0;
 	}
 	.hero-copy {
 		gap: 1.15rem;

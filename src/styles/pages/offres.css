@@ -15,6 +15,17 @@
 }
 
 
+/* E-commerce (Sur mesure masqué) : 3 cartes de même taille sur PC. */
+@media (min-width: 1101px) {
+	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		align-items: stretch;
+	}
+	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-list--more { columns: 1; }
+	/* Boutons alignés en bas des 3 cartes */
+	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-body .button { margin-top: auto; }
+}
+
 .pricing-card {
 	position: relative;
 	display: flex;
