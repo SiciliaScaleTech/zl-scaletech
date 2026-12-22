@@ -32,7 +32,7 @@ export interface Offer {
 
 const payment = 'Moyens de paiement installés (CB, PayPal, Stripe…) : prêt à vendre dès la livraison';
 const support = '1 mois de support offert';
-/** Inclus dans toutes les offres : point clé pour les praticiennes. */
+/** Inclus dans toutes les offres : point clé pour les praticiens. */
 const testimonials = "Témoignages de vos clients intégrés directement à la page d'accueil";
 
 export const OFFERS: Offer[] = [
