@@ -1,22 +1,19 @@
 /* Page Offres */
 
 .offers-page__intro { display: grid; justify-items: start; gap: 1.25rem; }
-.offers-page__intro h1 { max-width: 20ch; font-size: clamp(1.875rem, 4.25vw, 3.25rem); }
+.offers-page__intro h1 { font-size: clamp(1.875rem, 3.6vw, 3rem); }
 .offers-page__text { max-width: 42rem; font-size: 1.125rem; }
 
 .pricing-grid {
 	scroll-margin-top: 7rem;
 	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
-	gap: 1rem;
-	align-items: stretch;
+	/* 2 × 2 : cartes larges, détail dépliable. */
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.5rem;
+	align-items: start;
 	margin-top: clamp(2.5rem, 5vw, 3.5rem);
 }
 
-/* En mode e-commerce, l'offre Sur mesure est masquée : 3 colonnes. */
-.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-grid {
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-}
 
 .pricing-card {
 	position: relative;
@@ -101,7 +98,29 @@
 
 .pricing-note { color: var(--color-muted); font-size: 0.85rem; font-style: italic; }
 
-.pricing-body .button { margin-top: auto; }
+.pricing-body .button { margin-top: 0.5rem; align-self: flex-start; }
+
+/* « En savoir plus » : détail complet sans JavaScript */
+.pricing-more { border-top: 1px solid rgb(74 25 66 / 0.12); padding-top: 0.75rem; }
+.pricing-more summary {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	color: var(--color-violet);
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+}
+.pricing-more summary::-webkit-details-marker { display: none; }
+.pricing-more summary::after { content: '▾'; }
+.pricing-more[open] summary::after { content: '▴'; }
+.pricing-more summary:focus-visible { outline: 2px solid var(--color-violet); outline-offset: 0.25rem; border-radius: 0.25rem; }
+.pricing-more .pricing-list--more { display: block; margin-top: 1rem; padding-top: 0; border-top: 0; columns: 2; column-gap: 2rem; }
+.pricing-list--more li { break-inside: avoid; margin-bottom: 0.6rem; }
+.pricing-more .pricing-note { margin-top: 0.5rem; }
+.pricing-card--night .pricing-more { border-top-color: rgb(255 255 255 / 0.16); }
+.pricing-card--night .pricing-more summary { color: var(--color-blush); }
+.pricing-card--night .pricing-more summary:focus-visible { outline-color: var(--color-blush); }
 
 .pricing-maintenance { color: var(--color-violet); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
 .pricing-maintenance:hover { text-decoration: underline; }
@@ -135,14 +154,13 @@
 .offers-cta .button--light { color: var(--color-violet); }
 
 @media (max-width: 1100px) {
-	.pricing-grid,
-	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-grid,
 	.terms-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.pricing-more .pricing-list--more { columns: 1; }
 }
 
 @media (max-width: 700px) {
 	.offers-page__intro h1 { max-width: none; }
 	.pricing-grid,
-	.site-type-scope:has(.site-switch input[value="e-commerce"]:checked) .pricing-grid,
 	.terms-grid { grid-template-columns: 1fr; }
+	.pricing-more .pricing-list--more { columns: 1; }
 }
